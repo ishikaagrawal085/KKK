@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanha ki Kaksha – Class 6 to 10 | CBSE Notes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --y:    #fbbf24;
+      --yd:   #92400e;
+      --yl:   #fffbeb;
+      --g:    #15803d;
+      --gm:   #16a34a;
+      --gl:   #f0fdf4;
+      --w:    #ffffff;
+      --t1:   #1c1917;
+      --t2:   #78716c;
+      --bg:   #ffffff;
+      --br:   #fde68a;
+      --r:    14px;
+      --r2:   22px;
+    }
+    body { font-family: "Inter", sans-serif; background: var(--bg); color: var(--t1); }
+
+    nav {
+      background: var(--g);
+      border-bottom: none;
+      padding: 0 28px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .nav-logo {
+      font-family: "Baloo 2", sans-serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--y);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-logo span { color: var(--w); }
+    .nav-links { display: flex; gap: 6px; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all .2s;
+    }
+    .nav-links a:hover { background: rgba(255,255,255,0.15); color: var(--y); }
+
+    .hero {
+      background: var(--w);
+      padding: 0 28px;
+      min-height: 88vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .hero-left { padding: 3rem 0; }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--y);
+      border: 1.5px solid var(--yd);
+      color: var(--g);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 20px;
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 {
+      font-family: "Baloo 2", sans-serif;
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--t1);
+      margin-bottom: 1rem;
+    }
+    .hero h1 em { font-style: normal; color: var(--g); }
+    .hero h1 mark {
+      background: var(--y);
+      color: var(--t1);
+      padding: 0 6px;
+      border-radius: 6px;
+      font-style: normal;
+    }
+    .hero-desc {
+      font-size: 1rem;
+      color: var(--t2);
+      line-height: 1.7;
+      margin-bottom: 2rem;
+      max-width: 420px;
+    }
+    .hero-desc strong { color: var(--g); }
+    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--g);
+      color: white;
+      padding: 12px 28px;
+      border-radius: var(--r2);
+      font-size: 15px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: all .2s;
+      font-family: "Baloo 2", sans-serif;
+    }
+    .btn-primary:hover { background: #166534; transform: translateY(-2px); }
+    .btn-secondary {
+      background: var(--y);
+      color: var(--g);
+      border: 2px solid var(--y);
+      padding: 12px 28px;
+      border-radius: var(--r2);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: all .2s;
+      font-family: "Baloo 2", sans-serif;
+    }
+    .btn-secondary:hover { background: var(--y); transform: translateY(-2px); }
+
+    .hero-right {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 2rem 0;
+    }
+    .hero-card {
+      background: var(--yl);
+      border: 1.5px solid var(--y);
+      border-radius: var(--r);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .hero-card-icon { font-size: 1.8rem; flex-shrink: 0; }
+    .hero-card h3 { font-family: "Baloo 2", sans-serif; font-size: .95rem; font-weight: 700; color: var(--t1); }
+    .hero-card p { font-size: 12px; color: var(--t2); margin-top: 2px; }
+    .hero-card.featured { background: var(--yl); border-color: var(--y); }
+
+    .stats-strip {
+      background: var(--g);
+      padding: 18px 28px;
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-n { font-family: "Baloo 2", sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--y); }
+    .stat-l { font-size: 11.5px; color: rgba(255,255,255,0.75); margin-top: 1px; }
+
+    .wrap { max-width: 860px; margin: 0 auto; padding: 3rem 24px; }
+    .sec-label {
+      display: inline-block;
+      background: var(--y);
+      color: var(--g);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 12px;
+      margin-bottom: .6rem;
+    }
+    .sec-title {
+      font-family: "Baloo 2", sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--t1);
+      margin-bottom: 1.6rem;
+    }
+
+    .filter-pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      padding: 7px 18px;
+      border-radius: 22px;
+      font-size: 13px;
+      font-weight: 500;
+      border: 1.5px solid var(--br);
+      background: var(--w);
+      color: var(--t2);
+      cursor: pointer;
+      transition: all .18s;
+      user-select: none;
+    }
+    .pill:hover { border-color: var(--gm); color: var(--g); }
+    .pill.on { background: var(--y); color: var(--g); border-color: var(--g); }
+
+    .type-bar {
+      display: inline-flex;
+      background: var(--yl);
+      border: 1.5px solid var(--y);
+      border-radius: 24px;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+    }
+    .ttype {
+      padding: 7px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      background: transparent;
+      color: var(--t2);
+      border: none;
+      font-family: "Baloo 2", sans-serif;
+      transition: all .18s;
+    }
+    .ttype.on { background: var(--y); color: var(--g); border-radius: 22px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--w);
+      border: 1.5px solid #fde68a;
+      border-radius: var(--r);
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: box-shadow .18s, transform .18s;
+    }
+    .card:hover { box-shadow: 0 8px 24px rgba(21,128,61,.12); transform: translateY(-3px); }
+    .card.picked { border-color: var(--g); background: var(--gl); }
+    .cbadge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 10px;
+      width: fit-content;
+    }
+    .b-hot  { background: #fee2e2; color: #991b1b; }
+    .b-pop  { background: var(--yl); color: var(--yd); }
+    .b-free { background: var(--gl); color: var(--g); }
+    .b-bun  { background: #fef3c7; color: #92400e; }
+    .card h3 { font-family: "Baloo 2", sans-serif; font-size: .95rem; font-weight: 700; color: var(--t1); line-height: 1.3; }
+    .card p  { font-size: 12px; color: var(--t2); line-height: 1.5; flex: 1; }
+    .cmeta   { font-size: 10.5px; color: var(--t2); background: var(--bg); padding: 2px 8px; border-radius: 6px; width: fit-content; }
+    .cfoot   { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 4px; }
+    .cprice  { font-family: "Baloo 2", sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--g); }
+    .cprice.free { color: var(--gm); }
+
+    /* ── BUNDLE PRICE STYLING ── */
+    .price-wrap { display: flex; flex-direction: column; gap: 1px; }
+    .price-original { font-family: "Baloo 2", sans-serif; font-size: 0.75rem; color: var(--t2); text-decoration: line-through; }
+    .price-discounted { font-family: "Baloo 2", sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--g); }
+    .price-save { font-size: 10px; font-weight: 600; color: #dc2626; background: #fee2e2; padding: 1px 6px; border-radius: 8px; width: fit-content; }
+
+    .cbuy   { background: var(--y); color: var(--g); border: none; padding: 6px 12px; border-radius: 12px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: "Baloo 2", sans-serif; transition: background .15s; flex-shrink: 0; }
+    .cbuy:hover { background: #166534; }
+    .csel   { background: var(--w); color: var(--g); border: 1.5px solid var(--g); padding: 6px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: "Baloo 2", sans-serif; transition: all .15s; flex-shrink: 0; }
+    .csel.on { background: var(--y); color: var(--t1); border-color: var(--y); }
+    .cfree-btn { background: var(--gm); color: white; border: none; padding: 6px 14px; border-radius: 12px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: "Baloo 2", sans-serif; }
+    .no-res { grid-column: 1/-1; text-align: center; padding: 2.5rem; color: var(--t2); font-size: 14px; }
+
+    /* ── FREE DOWNLOAD MODAL ── */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-overlay.on { display: flex; }
+    .modal-box {
+      background: var(--w);
+      border-radius: var(--r2);
+      padding: 2rem;
+      max-width: 420px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,.25);
+      position: relative;
+    }
+    .modal-icon { font-size: 3rem; margin-bottom: .5rem; }
+    .modal-box h2 { font-family: "Baloo 2", sans-serif; font-size: 1.3rem; font-weight: 800; color: var(--g); margin-bottom: .4rem; }
+    .modal-box p { font-size: 13px; color: var(--t2); line-height: 1.6; margin-bottom: 1.2rem; }
+    .modal-wa-btn {
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      font-weight: 700;
+      font-family: "Baloo 2", sans-serif;
+      padding: 11px 28px;
+      border-radius: 22px;
+      font-size: .95rem;
+      text-decoration: none;
+      margin-bottom: .6rem;
+    }
+    .modal-close {
+      display: block;
+      margin: .6rem auto 0;
+      background: none;
+      border: none;
+      color: var(--t2);
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .cart-bar {
+      display: none;
+      position: sticky;
+      bottom: 0;
+      z-index: 99;
+      background: var(--g);
+      padding: 14px 24px;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 -4px 16px rgba(0,0,0,.15);
+    }
+    .cart-bar.on { display: flex; }
+    .cart-info { font-family: "Baloo 2", sans-serif; font-weight: 700; color: var(--y); font-size: 14px; }
+    .cart-go { background: var(--y); color: var(--g); border: none; padding: 9px 22px; border-radius: 18px; font-family: "Baloo 2", sans-serif; font-weight: 700; font-size: 14px; cursor: pointer; }
+
+    .wa-strip {
+      background: var(--yl);
+      border-top: 2px solid var(--y);
+      border-bottom: 2px solid var(--y);
+      padding: 1.4rem 2rem;
+      text-align: center;
+    }
+    .wa-strip h2 { font-family: "Baloo 2", sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--g); margin-bottom: .3rem; }
+    .wa-strip p { font-size: 13px; color: var(--t2); margin-bottom: .8rem; }
+    .wa-strip-btn { display: inline-block; background: #25d366; color: white; font-weight: 700; font-family: "Baloo 2", sans-serif; padding: 10px 28px; border-radius: 22px; font-size: .95rem; text-decoration: none; }
+
+    .custom-wrap {
+      background: var(--w);
+      border: 2px dashed var(--y);
+      border-radius: var(--r);
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .custom-left h2 { font-family: "Baloo 2", sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--g); margin-bottom: .5rem; }
+    .custom-left p { font-size: 13px; color: var(--t2); line-height: 1.7; }
+    .custom-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1rem; }
+    .ctag { background: var(--gl); border: 1px solid var(--br); border-radius: 14px; padding: 4px 12px; font-size: 12px; color: var(--g); font-weight: 500; }
+    .custom-right { text-align: center; }
+    .custom-big-btn { display: inline-block; background: var(--y); color: var(--g); padding: 14px 32px; border-radius: var(--r2); font-family: "Baloo 2", sans-serif; font-size: 1rem; font-weight: 700; text-decoration: none; transition: transform .15s; }
+    .custom-big-btn:hover { transform: translateY(-2px); }
+    .custom-note { font-size: 12px; color: var(--t2); margin-top: .6rem; }
+
+    .doubt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .dcard {
+      background: var(--w);
+      border: 1.5px solid var(--br);
+      border-radius: var(--r);
+      padding: 1.4rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+    }
+    .dcard.feat { border-color: var(--y); background: var(--yl); }
+    .dtop-badge {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--y);
+      color: var(--t1);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 14px;
+      border-radius: 12px;
+      white-space: nowrap;
+      font-family: "Baloo 2", sans-serif;
+    }
+    .dicon { font-size: 2rem; }
+    .dcard h3 { font-family: "Baloo 2", sans-serif; font-size: 1rem; font-weight: 700; color: var(--g); }
+    .dcard p { font-size: 12px; color: var(--t2); line-height: 1.5; flex: 1; }
+    .dprice { font-family: "Baloo 2", sans-serif; font-size: 1.4rem; font-weight: 800; color: var(--g); }
+    .dprice span { font-size: 12px; color: var(--t2); font-weight: 400; }
+    .dbtn { display: inline-block; background: var(--y); color: var(--g); padding: 9px 20px; border-radius: 16px; font-size: 13px; font-weight: 600; text-decoration: none; font-family: "Baloo 2", sans-serif; transition: transform .15s; }
+    .dbtn:hover { transform: translateY(-2px); }
+    .dbtn.yellow { background: var(--y); color: var(--t1); }
+    .dnote { background: var(--yl); border-left: 3px solid var(--y); border-radius: 8px; padding: 10px 14px; font-size: 12.5px; color: var(--yd); margin-top: 1rem; }
+
+    .steps-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; }
+    .step { background: var(--w); border: 1.5px solid var(--br); border-radius: var(--r); padding: 1.4rem 1rem; text-align: center; }
+    .step-num { width: 36px; height: 36px; background: var(--y); color: var(--g); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: "Baloo 2", sans-serif; font-weight: 700; font-size: 15px; margin: 0 auto .8rem; }
+    .step h3 { font-family: "Baloo 2", sans-serif; font-size: .9rem; font-weight: 700; color: var(--g); margin-bottom: .3rem; }
+    .step p { font-size: 12px; color: var(--t2); line-height: 1.5; }
+
+    .fb-box { background: var(--w); border: 1.5px solid var(--br); border-radius: var(--r); padding: 1.6rem; max-width: 540px; margin: 0 auto; }
+    .fb-note { background: var(--yl); border-left: 3px solid var(--y); border-radius: 8px; padding: 10px 14px; font-size: 13px; color: var(--yd); margin-bottom: 1.2rem; }
+    .fb-box label { display: block; font-size: 13px; font-weight: 600; color: var(--g); margin-bottom: 5px; margin-top: 14px; }
+    .fb-box label:first-of-type { margin-top: 0; }
+    .star-row { display: flex; gap: 6px; }
+    .star { font-size: 1.6rem; cursor: pointer; color: #d1d5db; transition: color .15s; }
+    .star.on { color: var(--y); }
+    .fb-box input, .fb-box textarea, .fb-box select {
+      width: 100%; padding: 9px 12px; border: 1.5px solid var(--br);
+      border-radius: var(--r); font-size: 13.5px; font-family: "Inter", sans-serif;
+      color: var(--t1); background: var(--bg); outline: none;
+    }
+    .fb-box input:focus, .fb-box textarea:focus, .fb-box select:focus { border-color: var(--gm); }
+    .fb-box textarea { resize: vertical; min-height: 90px; }
+    .fb-submit { margin-top: 16px; width: 100%; padding: 12px; background: var(--y); color: var(--g); border: none; border-radius: var(--r); font-size: 14px; font-weight: 700; font-family: "Baloo 2", sans-serif; cursor: pointer; }
+    .fb-submit:hover { background: #166534; }
+    .fb-ok { display: none; text-align: center; padding: 1rem; color: var(--g); font-weight: 600; font-size: 14px; margin-top: 8px; }
+
+    footer { background: var(--g); color: rgba(255,255,255,.85); padding: 2.4rem 2rem; text-align: center; }
+    footer h3 { font-family: "Baloo 2", sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--y); margin-bottom: .3rem; }
+    footer p { font-size: 13px; margin-bottom: .3rem; line-height: 1.8; }
+    footer a { color: var(--y); text-decoration: none; }
+    .fdiv { border: none; border-top: 1px solid rgba(255,255,255,.1); margin: 1.2rem 0; }
+
+    @media (max-width: 700px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-right { display: none; }
+      .hero h1 { font-size: 2rem; }
+      .custom-wrap { grid-template-columns: 1fr; }
+      .stats-strip { gap: 24px; }
+      nav { padding: 0 14px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- FREE DOWNLOAD MODAL -->
+<div class="modal-overlay" id="free-modal">
+  <div class="modal-box">
+    <div class="modal-icon">📩</div>
+    <h2>Get Your Free Sample!</h2>
+    <p>Message us on WhatsApp and we'll send the free PDF immediately — no payment needed!</p>
+    <a class="modal-wa-btn" id="modal-wa-link" href="#" target="_blank">📲 Get Free PDF on WhatsApp</a>
+    <button class="modal-close" onclick="closeModal()">No thanks, close</button>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">🌿 Kanha ki <span>Kaksha</span></a>
+  <ul class="nav-links">
+    <li><a onclick="go('notes')">Notes</a></li>
+    <li><a onclick="go('doubt')">Doubt Sessions</a></li>
+    <li><a onclick="go('custom')">Custom Notes</a></li>
+    <li><a onclick="go('how')">How It Works</a></li>
+    <li><a onclick="go('feedback')">Feedback</a></li>
+    <li><a onclick="go('contact')">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero" style="padding-top:1rem;padding-bottom:1rem;">
+  <div class="hero-left">
+    <h1>Your textbook's<br><em>best notes</em><br>are right here.</h1>
+    <p class="hero-desc">
+      <strong>notes from inside the chapter.</strong><br>
+      Concepts, definitions, activities & key terms — all organised, all clear.
+    </p>
+    <div class="hero-btns">
+      <a onclick="go('notes')" class="btn-primary">Browse Notes 📚</a>
+      <a onclick="go('doubt')" class="btn-primary">Book a Doubt Session 💬</a>
+      <a onclick="go('custom')" class="btn-primary">Custom notes ✏️</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card featured">
+      <div class="hero-card-icon">📖</div>
+      <div>
+        <h3>In-chapter notes</h3>
+        <p>Concepts & activities from inside the chapter — not chapter's Q&A</p>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-icon">💬</div>
+      <div>
+        <h3>Live Doubt Sessions</h3>
+        <p>1-on-1 or group sessions — starting at just ₹39/student</p>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-icon">✏️</div>
+      <div>
+        <h3>Custom Notes</h3>
+        <p>Any chapter, any subject — made just for you in 24 hrs</p>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-icon">📲</div>
+      <div>
+        <h3>WhatsApp Delivery</h3>
+        <p>Pay via UPI, get PDF on WhatsApp within 1–2 hours</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat"><div class="stat-n">Class 5–9</div><div class="stat-l">All Classes</div></div>
+  <div class="stat"><div class="stat-n">₹29 onwards</div><div class="stat-l">Affordable Pricing</div></div>
+  <div class="stat"><div class="stat-n">1–2 hrs</div><div class="stat-l">WhatsApp Delivery</div></div>
+</div>
+
+<!-- NOTES SECTION -->
+<div class="wrap" id="notes">
+  <div class="sec-label">📚 Browse Notes</div>
+  <div class="sec-title">Find Your Notes</div>
+
+  <div class="filter-pill-row" id="class-chips">
+    <span class="pill" onclick="setClass('5',this)">Class 5</span>
+    <span class="pill on" onclick="setClass('6',this)">Class 6</span>
+    <span class="pill" onclick="setClass('7',this)">Class 7</span>
+    <span class="pill" onclick="setClass('8',this)">Class 8</span>
+    <span class="pill" onclick="setClass('9',this)">Class 9</span>
+  </div>
+
+  <div class="filter-pill-row" id="subject-chips"></div>
+
+  <div class="type-bar">
+    <button class="ttype on" onclick="setType('all',this)">All</button>
+    <button class="ttype" onclick="setType('free',this)">✅ Free</button>
+    <button class="ttype" onclick="setType('chapter',this)">📄 Per Chapter</button>
+    <button class="ttype" onclick="setType('bundle',this)">📦 Bundle</button>
+  </div>
+
+  <div class="grid" id="notes-grid"></div>
+</div>
+
+<!-- CART BAR -->
+<div class="cart-bar" id="cart-bar">
+  <div class="cart-info" id="cart-info">0 selected • ₹0</div>
+  <button class="cart-go" onclick="orderCart()">Order on WhatsApp 📲</button>
+</div>
+
+<!-- WA BAR -->
+<div class="wa-strip">
+  <h2>📲 Order via WhatsApp</h2>
+  <p>Pay via UPI → send screenshot → get PDF within 1–2 hrs</p>
+  <a class="wa-strip-btn" href="https://wa.me/918306845613?text=Hi!%20I%20want%20to%20order%20notes." target="_blank">Message on WhatsApp</a>
+</div>
+
+<!-- DOUBT SESSIONS -->
+<div class="wrap" id="doubt">
+  <div class="sec-label">💬 Live Sessions</div>
+  <div class="sec-title">Doubt Solving Sessions</div>
+  <div class="doubt-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-width:600px;">
+    <div class="dcard">
+      <div class="dicon">⚡</div>
+      <h3>Half Hour Session</h3>
+      <p>30 min · Perfect for clearing concepts quickly before exams or after class.</p>
+      <div class="dprice">₹39 <span>/session</span></div>
+      <a class="dbtn" href="https://wa.me/918306845613?text=Hi!%20I%20want%20to%20book%20a%2030%20Min%20Doubt%20Session%20(%E2%82%B999)." target="_blank">Book Now 📲</a>
+    </div>
+    <div class="dcard feat">
+      <div class="dicon">🎯</div>
+      <h3>One Hour Session</h3>
+      <p>60 min · Go deep into a full chapter. Concept by concept, no rush, fully covered.</p>
+      <div class="dprice">₹59 <span>/session</span></div>
+      <a class="dbtn yellow" href="https://wa.me/918306845613?text=Hi!%20I%20want%20to%20book%20a%2060%20Min%20Doubt%20Session%20(%E2%82%B9149)." target="_blank">Book Now 📲</a>
+    </div>
+  </div>
+  <div class="dnote">📌 Sessions on <strong>Google Meet / WhatsApp Video</strong> · Book via WhatsApp</div>
+</div>
+
+<!-- CUSTOM NOTES -->
+<div class="wrap" id="custom">
+  <div class="sec-label">✨ Custom Made</div>
+  <div class="sec-title">Get Custom Notes Made</div>
+  <div class="custom-wrap">
+    <div class="custom-left">
+      <h2>Can't find what you need? 🎯</h2>
+      <p>Tell me any chapter, any subject — I'll make personalized notes just for you, delivered within 24 hours!</p>
+      <div class="custom-tags">
+        <span class="ctag">📚 Any chapter</span>
+        <span class="ctag">🏫 Any class</span>
+        <span class="ctag">📝 Your topics</span>
+        <span class="ctag">⚡ 24 hr delivery</span>
+      </div>
+    </div>
+    <div class="custom-right">
+      <a class="custom-big-btn" href="https://wa.me/918306845613?text=Hi!%20I%20need%20custom%20notes." target="_blank">WhatsApp for Custom Notes 📲</a>
+      <p class="custom-note">We reply within 1 hour!</p>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="wrap" id="how">
+  <div class="sec-label">📋 Process</div>
+  <div class="sec-title">How Does It Work?</div>
+  <div class="steps-row">
+    <div class="step"><div class="step-num">1</div><h3>Choose</h3><p>Pick your class, subject & chapter. Select multiple if needed!</p></div>
+    <div class="step"><div class="step-num">2</div><h3>Pay</h3><p>Pay via UPI — PhonePe, GPay, or Paytm. Super easy!</p></div>
+    <div class="step"><div class="step-num">3</div><h3>WhatsApp</h3><p>Send the payment screenshot on WhatsApp.</p></div>
+    <div class="step"><div class="step-num">4</div><h3>Get PDF</h3><p>Your notes PDF delivered in 1–2 hours. Done! ✅</p></div>
+  </div>
+</div>
+
+<!-- FEEDBACK -->
+<div class="wrap" id="feedback">
+  <div class="sec-label">💬 Feedback</div>
+  <div class="sec-title">Share Your Experience</div>
+  <div class="fb-box">
+    <label>Your Name</label>
+    <input type="text" id="fb-name" placeholder="e.g. Priya Sharma" />
+    <label>Class </label>
+    <input type="text" id="fb-class" placeholder="e.g. class 6" />
+      <!--<option value="">Select...</option>
+      <option>Class 5 – CBSE</option><option>Class 6 – CBSE</option><option>Class 7 – CBSE</option>
+      <option>Class 8 – CBSE</option><option>Class 9 – CBSE</option> -->
+    </select>
+    <label>Rating</label>
+    <div class="star-row">
+      <span class="star" onclick="setRating(1)">★</span>
+      <span class="star" onclick="setRating(2)">★</span>
+      <span class="star" onclick="setRating(3)">★</span>
+      <span class="star" onclick="setRating(4)">★</span>
+      <span class="star" onclick="setRating(5)">★</span>
+    </div>
+    <label>Your Feedback</label>
+    <textarea id="fb-text" placeholder="Tell us what you liked or how we can improve..."></textarea>
+    <button class="fb-submit" onclick="submitFeedback()">Submit Feedback ✅</button>
+    <div class="fb-ok" id="fb-ok">✅ Thank you! Feedback is received.</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <h3>🌿 Kanha ki Kaksha</h3>
+  <p>Quality Notes for Class 5-9 </p>
+  <hr class="fdiv" />
+  <!--<p>📧 <a href="mailto:ishikaagrawal085@gmail.com">youremail@gmail.com</a></p>-->
+  <p>📲 WhatsApp: <a href="https://wa.me/91XXXXXXXXXX" target="_blank">+91-8306845613</a></p>
+  <hr class="fdiv" />
+  <p style="font-size:12px;opacity:.5">© 2026 Kanha ki Kaksha · All rights reserved.</p>
+</footer>
+
+<script>
+var PHONE = '918306845613';
+
+// Bundle pricing config: chapterPrice × chapterCount = original, then your selling price
+// Format: { originalPrice: X, sellingPrice: Y }
+// This is auto-calculated in renderCards based on chapter price × count
+var BUNDLE_DISCOUNTS = {
+  '5-EVS-CBSE':   { original: 261, selling: 199 },
+  '6-Science-CBSE':   { original: 290, selling: 239 },
+  '6-SST-CBSE':       { original: 377, selling: 319 },
+  '7-Science-CBSE':   { original: 290,  selling: 239 },  // placeholder, adjust as needed
+  '7-SST-CBSE':       { original: 319, selling: 269 },
+  '8-Science-CBSE':   { original: 429,  selling: 379 },
+  '8-SST-CBSE':   { original: 234,  selling: 189 },
+  '9-Science-CBSE':   { original: 429, selling: 379 },
+  '10-Science-CBSE':  { original: 147, selling: 249 },
+  '6-Physics-ICSE':   { original: 150, selling: 149 },
+  '7-Physics-ICSE':   { original: 150, selling: 149 },
+  '8-Physics-ICSE':   { original: 150, selling: 149 },
+  '9-Physics-ICSE':   { original: 347, selling: 249 },
+  '10-Physics-ICSE':  { original: 347, selling: 249 },
+  '6-Chemistry-ICSE': { original: 150, selling: 149 },
+  '8-Chemistry-ICSE': { original: 150, selling: 149 },
+  '9-Chemistry-ICSE': { original: 347, selling: 249 },
+  '10-Chemistry-ICSE':{ original: 347, selling: 249 },
+  '6-Biology-ICSE':   { original: 150, selling: 149 },
+  '8-Biology-ICSE':   { original: 150, selling: 149 },
+  '9-Biology-ICSE':   { original: 247, selling: 249 },
+  '10-Biology-ICSE':  { original: 347, selling: 249 },
+  '6-History-ICSE':   { original: 150, selling: 149 },
+  '9-History-ICSE':   { original: 247, selling: 249 },
+  '10-History-ICSE':  { original: 247, selling: 249 },
+  '9-Civics-ICSE':    { original: 247, selling: 249 },
+  '10-Civics-ICSE':   { original: 247, selling: 249 },
+  '9-Geography-ICSE': { original: 247, selling: 249 },
+  '10-Geography-ICSE':{ original: 247, selling: 249 },
+};
+
+var notesData = [
+  // ── CBSE CLASS 5 (Coming Soon) ──────────────────────────────────────────
+  // ── CBSE CLASS 5 ────────────────────────────────────────────────────────
+  // Class 5 NCERT: EVS (Looking Around) has 22 chapters, no separate Science/SST
+  { class:'5', subject:'EVS',     board:'CBSE', type:'free',    badge:'free',    badgeText:'✅ Free',        title:'Ch 1 – Water—The Essence of Life',                        desc:'Free sample — Try before you buy — check the quality yourself.',            price:'FREE' },
+  { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Journey of a River', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' },
+  { class:'5', subject:'EVS',     board:'CBSE', type:'chapter', badge:'chapter', badgeText:'',         title:'Ch 3 – The Mystery of Food',           desc:'In-chapter notes — concepts, key terms and activities.',          price:'₹29' },
+  { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Our School—A Happy Place', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Our Vibrant Country', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Some Unique Places', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Energy—How Things Work', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Clothes—How Things are Made', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Rhythms of Nature', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Earth—Our Shared Home', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' },
+  { class:'5', subject:'EVS',     board:'CBSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',      title:'Full EVS – All 10 Chapters (Class 5)',       desc:'All 10 CBSE Class 5 EVS chapters. Best value!',                   price:'₹349', bundleKey:'5-EVS-CBSE'},
+  { class:'5', subject:'Maths',   board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 5 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'5', subject:'Hindi',   board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 5 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'5', subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 5 English Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+
+  // ── CBSE CLASS 6 SCIENCE ───────────────────────────────────────────────── 
+{ class:'6', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free Sample', title:'Ch 1 – The Wonderful World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, 
+{ class:'6', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free Sample', title:'Ch 2 – Diversity in the Living World', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Mindful Eating: A Path to a Healthy Body', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Exploring Magnets', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Measurement of Length and Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Materials Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Temperature and its Measurement', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – A Journey through States of Water', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Methods of Separation in Everyday Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Living Creatures: Exploring their Characteristics', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Natures Treasures', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Beyond Earth', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 12 Chapters (Class 6)', desc:'All 12 CBSE Class 6 Science chapters in one bundle. Best value!', price:'₹249', bundleKey:'6-Science-CBSE'}, 
+// ── CBSE CLASS 6 SST ───────────────────────────────────────────────────── 
+{ class:'6', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Locating Places on the Earth', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Oceans and Continents', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Landforms and Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Timeline and Sources of History', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – India, That Is Bharat', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Beginnings of Indian Civilisation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Indias Cultural Roots', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Unity in Diversity, or Many in the One', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Family and Community', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Grassroots Democracy Part 1', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Grassroots Democracy Part 2', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Grassroots Democracy Part 3', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – The Value of Work', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 14 – Economic Activities Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 14 Chapters (Class 6)', desc:'Complete CBSE Class 6 SST bundle.', price:'₹249', bundleKey:'6-SST-CBSE'}, 
+
+// ── CBSE CLASS 7 SCIENCE ───────────────────────────────────────────────── 
+{ class:'7', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – The Ever-Evolving World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – Exploring Substances: Acidic, Basic, and Neutral', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Electricity: Circuits and their Components', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – The World of Metals and Non-metals', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Changes Around Us: Physical and Chemical', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Adolescence: A Stage of Growth and Change', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Heat Transfer in Nature', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Measurement of Time and Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Life Processes in Animals', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Life Processes in Plants', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Light: Shadows and Reflections', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Earth, Moon, and the Sun', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 12 Chapters (Class 7)', desc:'All 12 CBSE Class 7 Science chapters in one bundle. Best value!', price:'₹349', bundleKey:'7-Science-CBSE'},
+
+ // ── CBSE CLASS 7 SST ───────────────────────────────────────────────────── 
+{ class:'7', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Geographical Diversity of India', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Understanding the Weather', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Climates of India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – New Beginnings: Cities and States', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – The Rise of Empires', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Age of Reorganisation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – The Gupta Era', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – How the Land Becomes Sacred', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – From the Rulers to the Ruled: Types of Governments', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – The Constitution of India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – From Barter to Money', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Understanding Markets', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 12 Chapters (Class 7)', desc:'Complete CBSE Class 7 SST bundle.', price:'₹249', bundleKey:'7-SST-CBSE'},
+ // ── CBSE CLASS 8 SCIENCE ───────────────────────────────────────────────── 
+{ class:'8', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Exploring the Investigative World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – The Invisible Living World: Beyond Our Naked Eye', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Health: The Ultimate Treasure', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Electricity: Magnetic and Heating Effects', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Exploring Forces', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Pressure, Winds, Storms, and Cyclones', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Particulate Nature of Matter', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Nature of Matter: Elements, Compounds, and Mixtures', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – The Amazing World of Solutes, Solvents, and Solutions', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Light: Mirrors and Lenses', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Keeping Time with the Skies', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – How Nature Works in Harmony', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Our Home: Earth, a Unique Life Sustaining Planet', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 13 Chapters (Class 8)', desc:'All 13 CBSE Class 8 Science chapters in one bundle. Best value!', price:'₹349', bundleKey:'8-Science-CBSE'},
+ // ── CBSE CLASS 8 SST ───────────────────────────────────────────────────── 
+{ class:'8', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Natural Resources and Their Use', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:"Ch 2 – Reshaping India's Political Map", desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – The Rise of the Marathas', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – The Colonial Era in India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:"Ch 5 – Universal Franchise and India's Electoral System", desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Parliamentary System: Legislature and Executive', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Factors of Production', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 7 Chapters (Class 8)', desc:'Complete CBSE Class 8 SST bundle. Best value!', price:'₹349', bundleKey:'8-SST-CBSE'}, 
+// ── CBSE CLASS 9 SCIENCE ───────────────────────────────────────────────── 
+{ class:'9', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Exploration: Entering the World of Secondary Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'9', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – Cell: The Building Block of Life', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Tissues in Action', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Describing Motion Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Exploring Mixtures and Separation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – How Forces Affect Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Work, Energy, and Simple Machines', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Journey Inside the Atom', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Atomic Foundations of Matter', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Sound Waves: Characteristics and Applications', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Reproduction: How Life Continues', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Patterns in Life: Diversity and Classification', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Earth as a System: Energy, Matter, and Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 13 Chapters (Class 9)', desc:'All 13 CBSE Class 9 Science chapters. Best value!', price:'₹449', bundleKey:'9-Science-CBSE'}, 
+// ── CBSE CLASS 10 SCIENCE ────────────────────────────────────────────────
+ { class:'10', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Free Sample – Science (Class 10)', desc:'Board exam sample — check quality.', price:'FREE' }, { class:'10', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Light: Reflection & Refraction', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹49' }, { class:'10', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Magnetic Effects of Current', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹49' }, { class:'10', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All Chapters (Class 10)', desc:'Complete Class 10 Science bundle.', price:'₹249', bundleKey:'10-Science-CBSE'},
+
+  // ── COMING SOON: CBSE Maths all classes ──────────────────────────────────
+  { class:'6',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 6 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'7',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 7 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'8',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 8 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'9',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 9 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+  { class:'10', subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 10 Maths Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+
+  // ── COMING SOON: CBSE Hindi all classes ──────────────────────────────────
+  { class:'6',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 6 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'7',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 7 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'8',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 8 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'9',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 9 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+  { class:'10', subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 10 Hindi Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+
+  // ── COMING SOON: CBSE English all classes ────────────────────────────────
+  { class:'6',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 6 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'7',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 7 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'8',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 8 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'9',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 9 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+  { class:'10', subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 10 English Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+
+  // ── ICSE PHYSICS all classes ──────────────────────────────────────────────
+  { class:'6',  subject:'Physics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Physics – Free Sample (Class 6)',  desc:'Motion, force basics — free sample.',                            price:'FREE' },
+  { class:'6',  subject:'Physics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ph Ch 3 – Motion',                desc:'Types of motion, speed, distance — in-chapter notes.',           price:'₹29' },
+  { class:'6',  subject:'Physics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Physics (Class 6)',           desc:'All Class 6 ICSE Physics chapters.',                             price:'₹149', bundleKey:'6-Physics-ICSE'},
+  { class:'7',  subject:'Physics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Physics – Free Sample (Class 7)',  desc:'Check quality before buying.',                                   price:'FREE' },
+  { class:'7',  subject:'Physics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ph Ch 2 – Motion & Time',         desc:'Speed, distance-time graphs — in-chapter notes.',                price:'₹29' },
+  { class:'7',  subject:'Physics', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ph Ch 4 – Light',                 desc:'Reflection, mirrors, image formation — in-chapter concepts.',    price:'₹29' },
+  { class:'7',  subject:'Physics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Physics (Class 7)',           desc:'All Class 7 ICSE Physics chapters.',                             price:'₹149', bundleKey:'7-Physics-ICSE'},
+  { class:'8',  subject:'Physics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Physics – Free Sample (Class 8)',  desc:'Check quality before buying.',                                   price:'FREE' },
+  { class:'8',  subject:'Physics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ph Ch 2 – Force & Pressure',      desc:'Types of forces, pressure — in-chapter notes.',                  price:'₹29' },
+  { class:'8',  subject:'Physics', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ph Ch 5 – Sound',                 desc:'Propagation, reflection, echo — in-chapter concepts.',           price:'₹29' },
+  { class:'8',  subject:'Physics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Physics (Class 8)',           desc:'All Class 8 ICSE Physics chapters.',                             price:'₹149', bundleKey:'8-Physics-ICSE'},
+  { class:'9',  subject:'Physics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Physics – Free Sample (Class 9)',  desc:'Check quality before buying.',                                   price:'FREE' },
+  { class:'9',  subject:'Physics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ph Ch 1 – Measurements & Motion', desc:'Units, motion equations — in-chapter notes.',                    price:'₹49' },
+  { class:'9',  subject:'Physics', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ph Ch 3 – Laws of Motion',        desc:'Newtons 3 laws, momentum — in-chapter concepts.',              price:'₹49' },
+  { class:'9',  subject:'Physics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Physics (Class 9)',           desc:'All Class 9 ICSE Physics chapters.',                             price:'₹249', bundleKey:'9-Physics-ICSE'},
+  { class:'10', subject:'Physics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Physics – Free Sample (Class 10)', desc:'Board exam sample — check quality.',                             price:'FREE' },
+  { class:'10', subject:'Physics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ph Ch 1 – Force, Work & Power',   desc:'Force, work, energy — in-chapter notes.',                        price:'₹49' },
+  { class:'10', subject:'Physics', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ph Ch 4 – Electromagnetism',      desc:'Motors, generators, Faraday — in-chapter concepts.',             price:'₹49' },
+  { class:'10', subject:'Physics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Physics (Class 10)',          desc:'All Class 10 ICSE Physics chapters.',                            price:'₹249', bundleKey:'10-Physics-ICSE'},
+
+  // ── ICSE CHEMISTRY ───────────────────────────────────────────────────────
+  { class:'6',  subject:'Chemistry', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Chemistry – Free Sample (Class 6)',  desc:'Matter, elements — free sample.',                              price:'FREE' },
+  { class:'6',  subject:'Chemistry', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ch Ch 1 – Matter',                  desc:'States of matter, properties — in-chapter notes.',             price:'₹29' },
+  { class:'6',  subject:'Chemistry', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Chemistry (Class 6)',           desc:'All Class 6 ICSE Chemistry chapters.',                         price:'₹149', bundleKey:'6-Chemistry-ICSE'},
+  { class:'8',  subject:'Chemistry', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Chemistry – Free Sample (Class 8)',  desc:'Check quality before buying.',                                 price:'FREE' },
+  { class:'8',  subject:'Chemistry', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ch Ch 2 – Atoms & Molecules',       desc:'Atomic structure, formulae — in-chapter notes.',               price:'₹29' },
+  { class:'8',  subject:'Chemistry', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Chemistry (Class 8)',           desc:'All Class 8 ICSE Chemistry chapters.',                         price:'₹149', bundleKey:'8-Chemistry-ICSE'},
+  { class:'9',  subject:'Chemistry', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Chemistry – Free Sample (Class 9)',  desc:'Check quality before buying.',                                 price:'FREE' },
+  { class:'9',  subject:'Chemistry', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ch Ch 3 – Water',                   desc:'Properties, purification, hardness — in-chapter notes.',       price:'₹49' },
+  { class:'9',  subject:'Chemistry', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ch Ch 5 – The Periodic Table',      desc:'Groups, periods, properties — in-chapter concepts.',           price:'₹49' },
+  { class:'9',  subject:'Chemistry', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Chemistry (Class 9)',           desc:'All Class 9 ICSE Chemistry chapters.',                         price:'₹249', bundleKey:'9-Chemistry-ICSE'},
+  { class:'10', subject:'Chemistry', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Chemistry – Free Sample (Class 10)', desc:'Board exam sample — check quality.',                           price:'FREE' },
+  { class:'10', subject:'Chemistry', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ch Ch 7 – Metallurgy',              desc:'Extraction of metals — in-chapter notes.',                     price:'₹49' },
+  { class:'10', subject:'Chemistry', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ch Ch 12 – Organic Chemistry',      desc:'Hydrocarbons, reactions — in-chapter concepts.',               price:'₹49' },
+  { class:'10', subject:'Chemistry', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Chemistry (Class 10)',          desc:'All Class 10 ICSE Chemistry chapters.',                        price:'₹249', bundleKey:'10-Chemistry-ICSE'},
+
+  // ── ICSE BIOLOGY ─────────────────────────────────────────────────────────
+  { class:'6',  subject:'Biology', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Biology – Free Sample (Class 6)',   desc:'Cell, plants — free sample.',                                  price:'FREE' },
+  { class:'6',  subject:'Biology', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Bio Ch 2 – The Cell',               desc:'Cell structure, organelles — in-chapter notes.',               price:'₹29' },
+  { class:'6',  subject:'Biology', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Biology (Class 6)',             desc:'All Class 6 ICSE Biology chapters.',                           price:'₹149', bundleKey:'6-Biology-ICSE'},
+  { class:'8',  subject:'Biology', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Biology – Free Sample (Class 8)',   desc:'Check quality before buying.',                                 price:'FREE' },
+  { class:'8',  subject:'Biology', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Bio Ch 1 – Transport in Plants',    desc:'Osmosis, transpiration — in-chapter notes.',                   price:'₹29' },
+  { class:'8',  subject:'Biology', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Biology (Class 8)',             desc:'All Class 8 ICSE Biology chapters.',                           price:'₹149', bundleKey:'8-Biology-ICSE'},
+  { class:'9',  subject:'Biology', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Biology – Free Sample (Class 9)',   desc:'Check quality before buying.',                                 price:'FREE' },
+  { class:'9',  subject:'Biology', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Bio Ch 2 – Cell Cycle & Division',  desc:'Mitosis, meiosis — in-chapter notes.',                         price:'₹49' },
+  { class:'9',  subject:'Biology', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Biology (Class 9)',             desc:'All Class 9 ICSE Biology chapters.',                           price:'₹249', bundleKey:'9-Biology-ICSE'},
+  { class:'10', subject:'Biology', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Biology – Free Sample (Class 10)',  desc:'Board exam sample — check quality.',                           price:'FREE' },
+  { class:'10', subject:'Biology', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Bio Ch 1 – Cell Division',          desc:'Mitosis, meiosis, significance — in-chapter notes.',           price:'₹49' },
+  { class:'10', subject:'Biology', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Bio Ch 5 – Genetics',               desc:'Heredity, Mendel, chromosomes — in-chapter concepts.',         price:'₹49' },
+  { class:'10', subject:'Biology', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Biology (Class 10)',            desc:'All Class 10 ICSE Biology chapters.',                          price:'₹249', bundleKey:'10-Biology-ICSE'},
+
+  // ── ICSE HISTORY ─────────────────────────────────────────────────────────
+  { class:'6',  subject:'History', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE History – Free Sample (Class 6)',      desc:'Early civilisations — free sample.',                           price:'FREE' },
+  { class:'6',  subject:'History', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE His Ch 1 – Harappan Civilisation',     desc:'Sites, features, decline — in-chapter notes.',                price:'₹29' },
+  { class:'6',  subject:'History', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full History (Class 6)',               desc:'All Class 6 ICSE History chapters.',                           price:'₹149', bundleKey:'6-History-ICSE'},
+  { class:'9',  subject:'History', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE History – Free Sample (Class 9)',      desc:'Check quality before buying.',                                 price:'FREE' },
+  { class:'9',  subject:'History', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE His Ch 1 – The Harappan Civilisation', desc:'In-chapter notes, key concepts.',                             price:'₹49' },
+  { class:'9',  subject:'History', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full History (Class 9)',               desc:'All Class 9 ICSE History chapters.',                           price:'₹249', bundleKey:'9-History-ICSE'},
+  { class:'10', subject:'History', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE History – Free Sample (Class 10)',     desc:'Board exam sample — check quality.',                           price:'FREE' },
+  { class:'10', subject:'History', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE His Ch 1 – The First World War',       desc:'Causes, events, aftermath — in-chapter notes.',               price:'₹49' },
+  { class:'10', subject:'History', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full History (Class 10)',              desc:'All Class 10 ICSE History chapters.',                          price:'₹249', bundleKey:'10-History-ICSE'},
+
+  // ── ICSE CIVICS ──────────────────────────────────────────────────────────
+  { class:'9',  subject:'Civics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Civics – Free Sample (Class 9)',    desc:'Check quality before buying.',                                 price:'FREE' },
+  { class:'9',  subject:'Civics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Civ Ch 1 – The Constitution',       desc:'Features, Preamble — in-chapter notes.',                       price:'₹49' },
+  { class:'9',  subject:'Civics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Civics (Class 9)',              desc:'All Class 9 ICSE Civics chapters.',                            price:'₹249', bundleKey:'9-Civics-ICSE'},
+  { class:'10', subject:'Civics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Civics – Free Sample (Class 10)',   desc:'Board exam sample — check quality.',                           price:'FREE' },
+  { class:'10', subject:'Civics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Civ Ch 1 – The Union Legislature',  desc:'Lok Sabha, Rajya Sabha — in-chapter notes.',                   price:'₹49' },
+  { class:'10', subject:'Civics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Civics (Class 10)',             desc:'All Class 10 ICSE Civics chapters.',                           price:'₹249', bundleKey:'10-Civics-ICSE'},
+
+  // ── ICSE GEOGRAPHY ───────────────────────────────────────────────────────
+  { class:'9',  subject:'Geography', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Geography – Free Sample (Class 9)',  desc:'Check quality before buying.',                                price:'FREE' },
+  { class:'9',  subject:'Geography', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Geo Ch 1 – The Earth as a Planet',  desc:'Shape, size, rotation — in-chapter notes.',                   price:'₹49' },
+  { class:'9',  subject:'Geography', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Geography (Class 9)',           desc:'All Class 9 ICSE Geography chapters.',                        price:'₹249', bundleKey:'9-Geography-ICSE'},
+  { class:'10', subject:'Geography', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Geography – Free Sample (Class 10)', desc:'Board exam sample — check quality.',                          price:'FREE' },
+  { class:'10', subject:'Geography', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Geo Ch 2 – Map Work',               desc:'Scale, symbols, reading maps — in-chapter notes.',            price:'₹49' },
+  { class:'10', subject:'Geography', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Geography (Class 10)',          desc:'All Class 10 ICSE Geography chapters.',                       price:'₹249', bundleKey:'10-Geography-ICSE'},
+
+  // ── COMING SOON: ICSE Maths all classes ──────────────────────────────────
+  { class:'6',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 6 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'7',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 7 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'8',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 8 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'9',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 9 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+  { class:'10', subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 10 Maths Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+
+  // ── COMING SOON: ICSE English all classes ────────────────────────────────
+  { class:'6',  subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 6 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'7',  subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 7 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'8',  subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 8 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
+  { class:'9',  subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 9 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+  { class:'10', subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 10 English Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
+];
+
+var state = { board:'CBSE', class:'6', subject:'Science', type:'all' };
+var cart = {};
+var currentRating = 0;
+
+function go(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  var navH = document.querySelector('nav').offsetHeight;
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - navH - 16, behavior:'smooth' });
+}
+
+// ── FIX 1: CHIP SELECTION — properly deselect old, select new ──────────────
+function setClass(val, el) {
+  state.class = val;
+  document.querySelectorAll('#class-chips .pill').forEach(function(p){ p.classList.remove('on'); });
+  el.classList.add('on');
+  renderSubjectChips();
+  renderCards();
+}
+
+function setSubject(val, el) {
+  state.subject = val;
+  // Remove 'on' from ALL subject chips, add only to clicked
+  document.querySelectorAll('#subject-chips .pill').forEach(function(p){ p.classList.remove('on'); });
+  el.classList.add('on');
+  renderCards();
+}
+
+function setType(type, el) {
+  state.type = type;
+  document.querySelectorAll('.ttype').forEach(function(t){ t.classList.remove('on'); });
+  el.classList.add('on');
+  renderCards();
+}
+
+// ── FIX 2: FREE DOWNLOAD — modal instead of WhatsApp redirect ──────────────
+function showFreeModal(title) {
+  var msg = 'Hi! I want the free sample PDF:\n\n📚 ' + title + '\n\nPlease send it!';
+  document.getElementById('modal-wa-link').href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg);
+  document.getElementById('free-modal').classList.add('on');
+}
+
+function closeModal() {
+  document.getElementById('free-modal').classList.remove('on');
+}
+
+// Close modal on overlay click
+document.getElementById('free-modal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+
+// ── FIX 3: BUNDLE PRICING — strikethrough original + discounted ─────────────
+function getBundlePriceHTML(n) {
+  var key = n.bundleKey;
+  if (!key || !BUNDLE_DISCOUNTS[key]) {
+    // No discount data — show plain price
+    return '<span class="cprice">' + n.price + '</span>';
+  }
+  var d = BUNDLE_DISCOUNTS[key];
+  var saving = d.original - d.selling;
+  return '<div class="price-wrap">' +
+    '<span class="price-original">₹' + d.original + '</span>' +
+    '<span class="price-discounted">₹' + d.selling + '</span>' +
+    '<span class="price-save">Save ₹' + saving + '!</span>' +
+    '</div>';
+}
+
+function renderCards() {
+  var grid = document.getElementById('notes-grid');
+  var filtered = notesData.filter(function(n) {
+    var boardOk = n.board === 'both' || n.board === state.board;
+    var typeOk  = state.type === 'all' || n.type === state.type;
+    return n.class === state.class && n.subject === state.subject && boardOk && typeOk;
+  });
+
+  if (filtered.length === 0) {
+    var waMsg = encodeURIComponent('Hi! I need notes for Class ' + state.class + ' ' + state.subject + ' (' + state.board + '). Can you make them?');
+    grid.innerHTML =
+      '<div class="card" style="background:var(--yl);border-color:var(--y);">' +
+        '<span class="cbadge b-pop">🔜 Coming Soon</span>' +
+        '<h3>Class ' + state.class + ' ' + state.subject + ' Notes – Coming Soon!</h3>' +
+        '<p>We are working on it! Request your specific chapter and we will make it in 24 hrs.</p>' +
+        '<div class="cfoot" style="margin-top:8px;">' +
+          '<a href="https://wa.me/' + PHONE + '?text=' + waMsg + '" target="_blank" style="display:inline-block;background:#25d366;color:white;padding:7px 16px;border-radius:14px;font-size:12.5px;font-weight:600;text-decoration:none;">📲 Request on WhatsApp</a>' +
+        '</div>' +
+      '</div>';
+    return;
+  }
+
+  grid.innerHTML = filtered.map(function(n) {
+    var isFree   = n.price === 'FREE';
+    var isBundle = n.type === 'bundle';
+    var isSoon   = n.type === 'soon';
+    var isSelected = cart[n.title] !== undefined;
+    var safeTitle = n.title.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
+    var safePrice = n.price.replace(/'/g,"\\'");
+
+    // Coming Soon
+    if (isSoon) {
+      var waMsg2 = encodeURIComponent('Hi! I need notes for Class ' + n.class + ' ' + n.subject + '. Can you make them?');
+      return '<div class="card" style="background:var(--yl);border-color:var(--y);">' +
+        '<span class="cbadge b-pop">🔜 Coming Soon</span>' +
+        '<h3>' + n.title + '</h3><p>' + n.desc + '</p>' +
+        '<div class="cfoot" style="margin-top:8px;">' +
+        '<a href="https://wa.me/' + PHONE + '?text=' + waMsg2 + '" target="_blank" style="display:inline-block;background:#25d366;color:white;padding:7px 16px;border-radius:14px;font-size:12.5px;font-weight:600;text-decoration:none;">📲 Request on WhatsApp</a>' +
+        '</div></div>';
+    }
+
+    // Free sample card — uses modal now
+    if (isFree) {
+      return '<div class="card' + (isSelected?' picked':'') + '">' +
+        '<span class="cbadge b-free">' + n.badgeText + '</span>' +
+        '<h3>' + n.title + '</h3><p>' + n.desc + '</p>' +
+        '<div class="cmeta">Class ' + n.class + ' · ' + n.subject + ' · ' + (n.board==='both'?'CBSE & ICSE':n.board) + '</div>' +
+        '<div class="cfoot"><span class="cprice free">FREE</span>' +
+        '<button class="cfree-btn" onclick="showFreeModal(\'' + safeTitle + '\')">Get Free PDF 📩</button>' +
+        '<button class="csel' + (isSelected?' on':'') + '" onclick="toggleCart(\'' + safeTitle + '\',\'FREE\',this)">' + (isSelected?'✓ Added':'+ Select') + '</button>' +
+        '</div></div>';
+    }
+
+    // Bundle card — with strikethrough pricing
+    if (isBundle) {
+      var priceHTML = getBundlePriceHTML(n);
+      return '<div class="card' + (isSelected?' picked':'') + '">' +
+        '<span class="cbadge b-bun">' + n.badgeText + '</span>' +
+        '<h3>' + n.title + '</h3><p>' + n.desc + '</p>' +
+        '<div class="cmeta">Class ' + n.class + ' · ' + n.subject + ' · ' + (n.board==='both'?'CBSE & ICSE':n.board) + '</div>' +
+        '<div class="cfoot">' + priceHTML +
+        '<button class="cbuy" onclick="orderNote(\'' + safeTitle + '\',\'' + safePrice + '\')">Buy Bundle 📲</button>' +
+        '<button class="csel' + (isSelected?' on':'') + '" onclick="toggleCart(\'' + safeTitle + '\',\'' + safePrice + '\',this)">' + (isSelected?'✓ Added':'+ Select') + '</button>' +
+        '</div></div>';
+    }
+
+    // Regular chapter card
+    return '<div class="card' + (isSelected?' picked':'') + '" id="card-' + n.title.replace(/[^a-zA-Z0-9]/g,'') + '">' +
+      '<span class="cbadge b-' + n.badge + '">' + n.badgeText + '</span>' +
+      '<h3>' + n.title + '</h3><p>' + n.desc + '</p>' +
+      '<div class="cmeta">Class ' + n.class + ' · ' + n.subject + ' · ' + (n.board==='both'?'CBSE & ICSE':n.board) + '</div>' +
+      '<div class="cfoot"><span class="cprice">' + n.price + '</span>' +
+      '<button class="cbuy" onclick="orderNote(\'' + safeTitle + '\',\'' + safePrice + '\')">Buy Now</button>' +
+      '<button class="csel' + (isSelected?' on':'') + '" onclick="toggleCart(\'' + safeTitle + '\',\'' + safePrice + '\',this)">' + (isSelected?'✓ Added':'+ Select') + '</button>' +
+      '</div></div>';
+  }).join('');
+}
+
+function toggleCart(title, price, btn) {
+  if (cart[title]) {
+    delete cart[title];
+    btn.textContent = '+ Select';
+    btn.classList.remove('on');
+    var cardEl = document.getElementById('card-' + title.replace(/[^a-zA-Z0-9]/g,''));
+    if (cardEl) cardEl.classList.remove('picked');
+  } else {
+    cart[title] = { title: title, price: price };
+    btn.textContent = '✓ Added';
+    btn.classList.add('on');
+    var cardEl = document.getElementById('card-' + title.replace(/[^a-zA-Z0-9]/g,''));
+    if (cardEl) cardEl.classList.add('picked');
+  }
+  updateCartBar();
+}
+
+function updateCartBar() {
+  var keys = Object.keys(cart);
+  var bar = document.getElementById('cart-bar');
+  var info = document.getElementById('cart-info');
+  if (keys.length === 0) { bar.classList.remove('on'); return; }
+  var total = 0;
+  keys.forEach(function(k) {
+    var p = cart[k].price.replace('₹','');
+    if (!isNaN(parseInt(p))) total += parseInt(p);
+  });
+  info.textContent = keys.length + ' chapter' + (keys.length>1?'s':'') + ' selected • ₹' + total;
+  bar.classList.add('on');
+}
+
+function orderCart() {
+  var keys = Object.keys(cart);
+  if (keys.length === 0) return;
+  var total = 0;
+  var list = keys.map(function(k,i) {
+    var p = cart[k].price.replace('₹','');
+    if (!isNaN(parseInt(p))) total += parseInt(p);
+    return (i+1) + '. ' + cart[k].title + ' — ' + cart[k].price;
+  }).join('\n');
+  var msg = 'Hi! I want to order multiple notes:\n\n' + list + '\n\n💰 Total: ₹' + total + '\n🏫 Board: ' + state.board + '\n🎓 Class: ' + state.class + '\n\nPlease share payment details.';
+  window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg), '_blank');
+}
+
+function orderNote(title, price) {
+  var msg = 'Hi! I want to order:\n\n📚 ' + title + '\n🏫 Board: ' + state.board + '\n🎓 Class: ' + state.class + '\n💰 Price: ' + price + '\n\nPlease share payment details.';
+  window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg), '_blank');
+}
+
+var CBSE_SUBJECTS = [
+  { key:'Science', label:'📗 Science' },
+  { key:'Maths',   label:'📘 Maths' },
+  { key:'SST',     label:'📙 Social Science' },
+  { key:'Hindi',   label:'📕 Hindi' },
+  { key:'English', label:'📓 English' }
+];
+var CBSE_SUBJECTS_CLASS5 = [
+  { key:'EVS',     label:'🌱 EVS' },
+  { key:'Maths',   label:'📘 Maths' },
+  { key:'Hindi',   label:'📕 Hindi' },
+  { key:'English', label:'📓 English' }
+];
+
+var ICSE_SUBJECTS = [
+  { key:'Physics',   label:'⚡ Physics' },
+  { key:'Chemistry', label:'🧪 Chemistry' },
+  { key:'Biology',   label:'🌿 Biology' },
+  { key:'Maths',     label:'📘 Maths' },
+  { key:'History',   label:'📜 History' },
+  { key:'Civics',    label:'🏛️ Civics' },
+  { key:'Geography', label:'🌍 Geography' },
+  { key:'English',   label:'📓 English' }
+];
+
+function renderSubjectChips() {
+  var subjects;
+  if (state.board === 'ICSE') {
+    subjects = ICSE_SUBJECTS;
+  } else if (state.class === '5') {
+    subjects = CBSE_SUBJECTS_CLASS5;
+  } else {
+    subjects = CBSE_SUBJECTS;
+  }
+  var valid = subjects.some(function(s){ return s.key === state.subject; });
+  if (!valid) state.subject = subjects[0].key;
+  var html = subjects.map(function(s) {
+    var active = s.key === state.subject ? ' on' : '';
+    return '<span class="pill' + active + '" onclick="setSubject(\'' + s.key + '\',this)">' + s.label + '</span>';
+  }).join('');
+  document.getElementById('subject-chips').innerHTML = html;
+}
+
+function setRating(val) {
+  currentRating = val;
+  document.querySelectorAll('.star').forEach(function(s,i){ s.classList.toggle('on', i<val); });
+}
+
+function submitFeedback() {
+  var name = document.getElementById('fb-name').value.trim();
+  var cls  = document.getElementById('fb-class').value;
+  var text = document.getElementById('fb-text').value.trim();
+  if (!name||!cls||!currentRating||!text){ alert('Please fill in all fields.'); return; }
+  var stars=''; for(var i=0;i<currentRating;i++) stars+='★';
+  var msg='Feedback from: '+name+'\nClass: '+cls+'\nRating: '+stars+' ('+currentRating+'/5)\n\n'+text;
+  window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg),'_blank');
+  document.getElementById('fb-ok').style.display='block';
+  document.getElementById('fb-name').value='';
+  document.getElementById('fb-class').value='';
+  document.getElementById('fb-text').value='';
+  currentRating=0;
+  document.querySelectorAll('.star').forEach(function(s){ s.classList.remove('on'); });
+}
+
+renderSubjectChips();
+renderCards();
+</script>
+</body>
+</html>
