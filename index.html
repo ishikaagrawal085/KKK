@@ -264,7 +264,6 @@
     .cprice  { font-family: "Baloo 2", sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--g); }
     .cprice.free { color: var(--gm); }
 
-    /* ── BUNDLE PRICE STYLING ── */
     .price-wrap { display: flex; flex-direction: column; gap: 1px; }
     .price-original { font-family: "Baloo 2", sans-serif; font-size: 0.75rem; color: var(--t2); text-decoration: line-through; }
     .price-discounted { font-family: "Baloo 2", sans-serif; font-size: 1.1rem; font-weight: 700; color: var(--g); }
@@ -277,7 +276,6 @@
     .cfree-btn { background: var(--gm); color: white; border: none; padding: 6px 14px; border-radius: 12px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: "Baloo 2", sans-serif; }
     .no-res { grid-column: 1/-1; text-align: center; padding: 2.5rem; color: var(--t2); font-size: 14px; }
 
-    /* ── FREE DOWNLOAD MODAL ── */
     .modal-overlay {
       display: none;
       position: fixed;
@@ -465,6 +463,7 @@
   <a class="nav-logo" href="#">🌿 Kanha ki <span>Kaksha</span></a>
   <ul class="nav-links">
     <li><a onclick="go('notes')">Notes</a></li>
+    <li><a onclick="go('tuitions')">Online Tuitions</a></li>
     <li><a onclick="go('doubt')">Doubt Sessions</a></li>
     <li><a onclick="go('custom')">Custom Notes</a></li>
     <li><a onclick="go('how')">How It Works</a></li>
@@ -483,6 +482,7 @@
     </p>
     <div class="hero-btns">
       <a onclick="go('notes')" class="btn-primary">Browse Notes 📚</a>
+      <a onclick="go('tuitions')" class="btn-primary">Online Tuitions 🎓</a>
       <a onclick="go('doubt')" class="btn-primary">Book a Doubt Session 💬</a>
       <a onclick="go('custom')" class="btn-primary">Custom notes ✏️</a>
     </div>
@@ -493,6 +493,13 @@
       <div>
         <h3>In-chapter notes</h3>
         <p>Concepts & activities from inside the chapter — not chapter's Q&A</p>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-icon">🎓</div>
+      <div>
+        <h3>Online Tuitions</h3>
+        <p>Live classes on Google Meet — book a free trial today!</p>
       </div>
     </div>
     <div class="hero-card">
@@ -521,7 +528,7 @@
 
 <!-- STATS -->
 <div class="stats-strip">
-  <div class="stat"><div class="stat-n">Class 5–9</div><div class="stat-l">All Classes</div></div>
+  <div class="stat"><div class="stat-n">⭐ Free Trial Available</div><div class="stat-l">All Classes</div></div>
   <div class="stat"><div class="stat-n">₹29 onwards</div><div class="stat-l">Affordable Pricing</div></div>
   <div class="stat"><div class="stat-n">1–2 hrs</div><div class="stat-l">WhatsApp Delivery</div></div>
 </div>
@@ -562,6 +569,69 @@
   <h2>📲 Order via WhatsApp</h2>
   <p>Pay via UPI → send screenshot → get PDF within 1–2 hrs</p>
   <a class="wa-strip-btn" href="https://wa.me/918306845613?text=Hi!%20I%20want%20to%20order%20notes." target="_blank">Message on WhatsApp</a>
+</div>
+
+<!-- ONLINE TUITIONS -->
+<div class="wrap" id="tuitions">
+  <div class="sec-label">🎓 Live Online Classes</div>
+  <div class="sec-title">Online Tuition Classes</div>
+  <!--<p style="font-size:13.5px;color:var(--t2);margin-bottom:1.6rem;line-height:1.6;">
+    Expert-taught live classes on Google Meet · Class 5–9 · CBSE & ICSE · Personal attention guaranteed
+  </p>-->
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:1.8rem;">
+    <div class="hero-card"><div class="hero-card-icon">👨‍🏫</div><div><h3>Live Interactive Classes</h3><p>Ask doubts in real-time during class</p></div></div>
+    <div class="hero-card"><div class="hero-card-icon">📝</div><div><h3>Notes Included</h3><p>Learn How to Make Effective Notes</p></div></div>
+  </div>
+
+  <!-- ENQUIRY SELECTOR BOX -->
+  <div style="background:var(--yl);border:2px solid var(--y);border-radius:var(--r);padding:1.6rem;margin-bottom:1.4rem;">
+    <div style="font-family:'Baloo 2',sans-serif;font-size:1rem;font-weight:700;color:var(--g);margin-bottom:1.2rem;">
+      📋 Book Your Free Trial — Choose Your Details
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-bottom:1.2rem;">
+
+      <!-- Board -->
+      <div>
+        <div style="font-size:12px;font-weight:600;color:var(--g);margin-bottom:6px;">Board</div>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;" id="t-board-chips">
+          <span class="pill on" onclick="setTBoard('CBSE',this)">CBSE Board</span>
+          <span class="pill" onclick="setTBoard('ICSE',this)">ICSE Board</span>
+          <span class="pill" onclick="setTBoard('ICSE',this)">State Board</span>
+        </div>
+      </div>
+
+      <!-- Class -->
+      <div>
+        <div style="font-size:12px;font-weight:600;color:var(--g);margin-bottom:6px;">Class</div>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;" id="t-class-chips">
+          <span class="pill" onclick="setTClass('5',this)">5</span>
+          <span class="pill on" onclick="setTClass('6',this)">6</span>
+          <span class="pill" onclick="setTClass('7',this)">7</span>
+          <span class="pill" onclick="setTClass('8',this)">8</span>
+          <span class="pill" onclick="setTClass('9',this)">9</span>
+          <span class="pill" onclick="setTClass('10',this)">10</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Subject 
+    <div style="margin-bottom:1.2rem;">
+      <div style="font-size:12px;font-weight:600;color:var(--g);margin-bottom:6px;">Subject</div>
+      <div style="display:flex;gap:7px;flex-wrap:wrap;" id="t-subject-chips"></div>
+    </div>-->
+
+    <!-- WhatsApp CTA -->
+    <button id="t-wa-btn" onclick="window.open(this.dataset.href,'_blank')" data-href="https://wa.me/918306845613"
+  style="display:inline-block;background:#25d366;color:white;font-weight:700;font-family:'Baloo 2',sans-serif;padding:11px 28px;border-radius:22px;font-size:.95rem;text-decoration:none;border:none;cursor:pointer;">
+  📲 Book Free Trial 
+</button>
+    <div style="font-size:11.5px;color:var(--t2);margin-top:6px;">We reply within 1 hour!</div>
+  </div>
+
+  <div class="dnote">📌 Classes on <strong>Google Meet / WhatsApp Video</strong> · Timings as per your schedule · Enroll via WhatsApp</div>
 </div>
 
 <!-- DOUBT SESSIONS -->
@@ -630,10 +700,6 @@
     <input type="text" id="fb-name" placeholder="e.g. Priya Sharma" />
     <label>Class </label>
     <input type="text" id="fb-class" placeholder="e.g. class 6" />
-      <!--<option value="">Select...</option>
-      <option>Class 5 – CBSE</option><option>Class 6 – CBSE</option><option>Class 7 – CBSE</option>
-      <option>Class 8 – CBSE</option><option>Class 9 – CBSE</option> -->
-    </select>
     <label>Rating</label>
     <div class="star-row">
       <span class="star" onclick="setRating(1)">★</span>
@@ -653,9 +719,10 @@
 <footer id="contact">
   <h3>🌿 Kanha ki Kaksha</h3>
   <p>Quality Notes for Class 5-9 </p>
+  <p>Online Tuition Classes </p>
+  <p>Doubt Solving Sessions </p>
   <hr class="fdiv" />
-  <!--<p>📧 <a href="mailto:ishikaagrawal085@gmail.com">youremail@gmail.com</a></p>-->
-  <p>📲 WhatsApp: <a href="https://wa.me/91XXXXXXXXXX" target="_blank">+91-8306845613</a></p>
+  <p>📲 WhatsApp: <a href="https://wa.me/918306845613" target="_blank">+91-8306845613</a></p>
   <hr class="fdiv" />
   <p style="font-size:12px;opacity:.5">© 2026 Kanha ki Kaksha · All rights reserved.</p>
 </footer>
@@ -663,14 +730,11 @@
 <script>
 var PHONE = '918306845613';
 
-// Bundle pricing config: chapterPrice × chapterCount = original, then your selling price
-// Format: { originalPrice: X, sellingPrice: Y }
-// This is auto-calculated in renderCards based on chapter price × count
 var BUNDLE_DISCOUNTS = {
   '5-EVS-CBSE':   { original: 261, selling: 199 },
   '6-Science-CBSE':   { original: 290, selling: 239 },
   '6-SST-CBSE':       { original: 377, selling: 319 },
-  '7-Science-CBSE':   { original: 290,  selling: 239 },  // placeholder, adjust as needed
+  '7-Science-CBSE':   { original: 290,  selling: 239 },
   '7-SST-CBSE':       { original: 319, selling: 269 },
   '8-Science-CBSE':   { original: 429,  selling: 379 },
   '8-SST-CBSE':   { original: 234,  selling: 189 },
@@ -699,9 +763,6 @@ var BUNDLE_DISCOUNTS = {
 };
 
 var notesData = [
-  // ── CBSE CLASS 5 (Coming Soon) ──────────────────────────────────────────
-  // ── CBSE CLASS 5 ────────────────────────────────────────────────────────
-  // Class 5 NCERT: EVS (Looking Around) has 22 chapters, no separate Science/SST
   { class:'5', subject:'EVS',     board:'CBSE', type:'free',    badge:'free',    badgeText:'✅ Free',        title:'Ch 1 – Water—The Essence of Life',                        desc:'Free sample — Try before you buy — check the quality yourself.',            price:'FREE' },
   { class:'5', subject:'EVS', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Journey of a River', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' },
   { class:'5', subject:'EVS',     board:'CBSE', type:'chapter', badge:'chapter', badgeText:'',         title:'Ch 3 – The Mystery of Food',           desc:'In-chapter notes — concepts, key terms and activities.',          price:'₹29' },
@@ -710,49 +771,30 @@ var notesData = [
   { class:'5', subject:'Maths',   board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 5 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'5', subject:'Hindi',   board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 5 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'5', subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 5 English Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
-
-  // ── CBSE CLASS 6 SCIENCE ───────────────────────────────────────────────── 
-{ class:'6', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free Sample', title:'Ch 1 – The Wonderful World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, 
-{ class:'6', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free Sample', title:'Ch 2 – Diversity in the Living World', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Mindful Eating: A Path to a Healthy Body', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Exploring Magnets', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Measurement of Length and Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Materials Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Temperature and its Measurement', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – A Journey through States of Water', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Methods of Separation in Everyday Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Living Creatures: Exploring their Characteristics', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Natures Treasures', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Beyond Earth', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 12 Chapters (Class 6)', desc:'All 12 CBSE Class 6 Science chapters in one bundle. Best value!', price:'₹249', bundleKey:'6-Science-CBSE'}, 
-// ── CBSE CLASS 6 SST ───────────────────────────────────────────────────── 
-{ class:'6', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Locating Places on the Earth', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Oceans and Continents', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Landforms and Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Timeline and Sources of History', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – India, That Is Bharat', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Beginnings of Indian Civilisation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Indias Cultural Roots', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Unity in Diversity, or Many in the One', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Family and Community', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Grassroots Democracy Part 1', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Grassroots Democracy Part 2', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Grassroots Democracy Part 3', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – The Value of Work', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 14 – Economic Activities Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 14 Chapters (Class 6)', desc:'Complete CBSE Class 6 SST bundle.', price:'₹249', bundleKey:'6-SST-CBSE'}, 
-
-// ── CBSE CLASS 7 SCIENCE ───────────────────────────────────────────────── 
-{ class:'7', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – The Ever-Evolving World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – Exploring Substances: Acidic, Basic, and Neutral', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Electricity: Circuits and their Components', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – The World of Metals and Non-metals', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Changes Around Us: Physical and Chemical', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Adolescence: A Stage of Growth and Change', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Heat Transfer in Nature', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Measurement of Time and Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Life Processes in Animals', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Life Processes in Plants', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Light: Shadows and Reflections', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Earth, Moon, and the Sun', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 12 Chapters (Class 7)', desc:'All 12 CBSE Class 7 Science chapters in one bundle. Best value!', price:'₹349', bundleKey:'7-Science-CBSE'},
-
- // ── CBSE CLASS 7 SST ───────────────────────────────────────────────────── 
-{ class:'7', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Geographical Diversity of India', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Understanding the Weather', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Climates of India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – New Beginnings: Cities and States', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – The Rise of Empires', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Age of Reorganisation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – The Gupta Era', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – How the Land Becomes Sacred', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – From the Rulers to the Ruled: Types of Governments', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – The Constitution of India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – From Barter to Money', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Understanding Markets', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 12 Chapters (Class 7)', desc:'Complete CBSE Class 7 SST bundle.', price:'₹249', bundleKey:'7-SST-CBSE'},
- // ── CBSE CLASS 8 SCIENCE ───────────────────────────────────────────────── 
-{ class:'8', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Exploring the Investigative World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – The Invisible Living World: Beyond Our Naked Eye', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Health: The Ultimate Treasure', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Electricity: Magnetic and Heating Effects', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Exploring Forces', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Pressure, Winds, Storms, and Cyclones', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Particulate Nature of Matter', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Nature of Matter: Elements, Compounds, and Mixtures', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – The Amazing World of Solutes, Solvents, and Solutions', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Light: Mirrors and Lenses', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Keeping Time with the Skies', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – How Nature Works in Harmony', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Our Home: Earth, a Unique Life Sustaining Planet', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 13 Chapters (Class 8)', desc:'All 13 CBSE Class 8 Science chapters in one bundle. Best value!', price:'₹349', bundleKey:'8-Science-CBSE'},
- // ── CBSE CLASS 8 SST ───────────────────────────────────────────────────── 
-{ class:'8', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Natural Resources and Their Use', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:"Ch 2 – Reshaping India's Political Map", desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – The Rise of the Marathas', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – The Colonial Era in India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:"Ch 5 – Universal Franchise and India's Electoral System", desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Parliamentary System: Legislature and Executive', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Factors of Production', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 7 Chapters (Class 8)', desc:'Complete CBSE Class 8 SST bundle. Best value!', price:'₹349', bundleKey:'8-SST-CBSE'}, 
-// ── CBSE CLASS 9 SCIENCE ───────────────────────────────────────────────── 
-{ class:'9', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Exploration: Entering the World of Secondary Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'9', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – Cell: The Building Block of Life', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Tissues in Action', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Describing Motion Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Exploring Mixtures and Separation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – How Forces Affect Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Work, Energy, and Simple Machines', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Journey Inside the Atom', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Atomic Foundations of Matter', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Sound Waves: Characteristics and Applications', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Reproduction: How Life Continues', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Patterns in Life: Diversity and Classification', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Earth as a System: Energy, Matter, and Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 13 Chapters (Class 9)', desc:'All 13 CBSE Class 9 Science chapters. Best value!', price:'₹449', bundleKey:'9-Science-CBSE'}, 
-// ── CBSE CLASS 10 SCIENCE ────────────────────────────────────────────────
- { class:'10', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Free Sample – Science (Class 10)', desc:'Board exam sample — check quality.', price:'FREE' }, { class:'10', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Light: Reflection & Refraction', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹49' }, { class:'10', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Magnetic Effects of Current', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹49' }, { class:'10', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All Chapters (Class 10)', desc:'Complete Class 10 Science bundle.', price:'₹249', bundleKey:'10-Science-CBSE'},
-
-  // ── COMING SOON: CBSE Maths all classes ──────────────────────────────────
+  { class:'6', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free Sample', title:'Ch 1 – The Wonderful World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' },
+  { class:'6', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free Sample', title:'Ch 2 – Diversity in the Living World', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Mindful Eating: A Path to a Healthy Body', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Exploring Magnets', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Measurement of Length and Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Materials Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Temperature and its Measurement', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – A Journey through States of Water', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Methods of Separation in Everyday Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Living Creatures: Exploring their Characteristics', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Natures Treasures', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Beyond Earth', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 12 Chapters (Class 6)', desc:'All 12 CBSE Class 6 Science chapters in one bundle. Best value!', price:'₹249', bundleKey:'6-Science-CBSE'},
+  { class:'6', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Locating Places on the Earth', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Oceans and Continents', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Landforms and Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Timeline and Sources of History', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – India, That Is Bharat', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Beginnings of Indian Civilisation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Indias Cultural Roots', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Unity in Diversity, or Many in the One', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Family and Community', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Grassroots Democracy Part 1', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Grassroots Democracy Part 2', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Grassroots Democracy Part 3', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – The Value of Work', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 14 – Economic Activities Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'6', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 14 Chapters (Class 6)', desc:'Complete CBSE Class 6 SST bundle.', price:'₹249', bundleKey:'6-SST-CBSE'},
+  { class:'7', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – The Ever-Evolving World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – Exploring Substances: Acidic, Basic, and Neutral', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Electricity: Circuits and their Components', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – The World of Metals and Non-metals', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Changes Around Us: Physical and Chemical', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Adolescence: A Stage of Growth and Change', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Heat Transfer in Nature', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Measurement of Time and Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Life Processes in Animals', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Life Processes in Plants', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Light: Shadows and Reflections', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Earth, Moon, and the Sun', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 12 Chapters (Class 7)', desc:'All 12 CBSE Class 7 Science chapters in one bundle. Best value!', price:'₹349', bundleKey:'7-Science-CBSE'},
+  { class:'7', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Geographical Diversity of India', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 2 – Understanding the Weather', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Climates of India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – New Beginnings: Cities and States', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – The Rise of Empires', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Age of Reorganisation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – The Gupta Era', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – How the Land Becomes Sacred', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – From the Rulers to the Ruled: Types of Governments', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – The Constitution of India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – From Barter to Money', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Understanding Markets', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹29' }, { class:'7', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 12 Chapters (Class 7)', desc:'Complete CBSE Class 7 SST bundle.', price:'₹249', bundleKey:'7-SST-CBSE'},
+  { class:'8', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Exploring the Investigative World of Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – The Invisible Living World: Beyond Our Naked Eye', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Health: The Ultimate Treasure', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Electricity: Magnetic and Heating Effects', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Exploring Forces', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – Pressure, Winds, Storms, and Cyclones', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Particulate Nature of Matter', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Nature of Matter: Elements, Compounds, and Mixtures', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – The Amazing World of Solutes, Solvents, and Solutions', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Light: Mirrors and Lenses', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Keeping Time with the Skies', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – How Nature Works in Harmony', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Our Home: Earth, a Unique Life Sustaining Planet', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 13 Chapters (Class 8)', desc:'All 13 CBSE Class 8 Science chapters in one bundle. Best value!', price:'₹349', bundleKey:'8-Science-CBSE'},
+  { class:'8', subject:'SST', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Natural Resources and Their Use', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:"Ch 2 – Reshaping India's Political Map", desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – The Rise of the Marathas', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – The Colonial Era in India', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:"Ch 5 – Universal Franchise and India's Electoral System", desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – The Parliamentary System: Legislature and Executive', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Factors of Production', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'8', subject:'SST', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full SST – All 7 Chapters (Class 8)', desc:'Complete CBSE Class 8 SST bundle. Best value!', price:'₹349', bundleKey:'8-SST-CBSE'},
+  { class:'9', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 1 – Exploration: Entering the World of Secondary Science', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'9', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Ch 2 – Cell: The Building Block of Life', desc:'Free sample — Try before you buy — check the quality yourself.', price:'FREE' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 3 – Tissues in Action', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 4 – Describing Motion Around Us', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 5 – Exploring Mixtures and Separation', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 6 – How Forces Affect Motion', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 7 – Work, Energy, and Simple Machines', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 8 – Journey Inside the Atom', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 9 – Atomic Foundations of Matter', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Sound Waves: Characteristics and Applications', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 11 – Reproduction: How Life Continues', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 12 – Patterns in Life: Diversity and Classification', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Earth as a System: Energy, Matter, and Life', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹39' }, { class:'9', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All 13 Chapters (Class 9)', desc:'All 13 CBSE Class 9 Science chapters. Best value!', price:'₹449', bundleKey:'9-Science-CBSE'},
+  { class:'10', subject:'Science', board:'CBSE', type:'free', badge:'free', badgeText:'✅ Free', title:'Free Sample – Science (Class 10)', desc:'Board exam sample — check quality.', price:'FREE' }, { class:'10', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 10 – Light: Reflection & Refraction', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹49' }, { class:'10', subject:'Science', board:'CBSE', type:'chapter', badge:'chapter', badgeText:'', title:'Ch 13 – Magnetic Effects of Current', desc:'In-chapter notes — concepts, key terms and activities.', price:'₹49' }, { class:'10', subject:'Science', board:'CBSE', type:'bundle', badge:'bundle', badgeText:'📦 Bundle', title:'Full Science – All Chapters (Class 10)', desc:'Complete Class 10 Science bundle.', price:'₹249', bundleKey:'10-Science-CBSE'},
   { class:'6',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 6 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'7',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 7 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'8',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 8 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'9',  subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 9 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
   { class:'10', subject:'Maths', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 10 Maths Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
-
-  // ── COMING SOON: CBSE Hindi all classes ──────────────────────────────────
   { class:'6',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 6 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'7',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 7 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'8',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 8 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'9',  subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 9 Hindi Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
   { class:'10', subject:'Hindi', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 10 Hindi Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
-
-  // ── COMING SOON: CBSE English all classes ────────────────────────────────
   { class:'6',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 6 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'7',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 7 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'8',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 8 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'9',  subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 9 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
   { class:'10', subject:'English', board:'CBSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'Class 10 English Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
-
-  // ── ICSE PHYSICS all classes ──────────────────────────────────────────────
   { class:'6',  subject:'Physics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Physics – Free Sample (Class 6)',  desc:'Motion, force basics — free sample.',                            price:'FREE' },
   { class:'6',  subject:'Physics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ph Ch 3 – Motion',                desc:'Types of motion, speed, distance — in-chapter notes.',           price:'₹29' },
   { class:'6',  subject:'Physics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Physics (Class 6)',           desc:'All Class 6 ICSE Physics chapters.',                             price:'₹149', bundleKey:'6-Physics-ICSE'},
@@ -772,8 +814,6 @@ var notesData = [
   { class:'10', subject:'Physics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ph Ch 1 – Force, Work & Power',   desc:'Force, work, energy — in-chapter notes.',                        price:'₹49' },
   { class:'10', subject:'Physics', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ph Ch 4 – Electromagnetism',      desc:'Motors, generators, Faraday — in-chapter concepts.',             price:'₹49' },
   { class:'10', subject:'Physics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Physics (Class 10)',          desc:'All Class 10 ICSE Physics chapters.',                            price:'₹249', bundleKey:'10-Physics-ICSE'},
-
-  // ── ICSE CHEMISTRY ───────────────────────────────────────────────────────
   { class:'6',  subject:'Chemistry', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Chemistry – Free Sample (Class 6)',  desc:'Matter, elements — free sample.',                              price:'FREE' },
   { class:'6',  subject:'Chemistry', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ch Ch 1 – Matter',                  desc:'States of matter, properties — in-chapter notes.',             price:'₹29' },
   { class:'6',  subject:'Chemistry', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Chemistry (Class 6)',           desc:'All Class 6 ICSE Chemistry chapters.',                         price:'₹149', bundleKey:'6-Chemistry-ICSE'},
@@ -788,8 +828,6 @@ var notesData = [
   { class:'10', subject:'Chemistry', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Ch Ch 7 – Metallurgy',              desc:'Extraction of metals — in-chapter notes.',                     price:'₹49' },
   { class:'10', subject:'Chemistry', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Ch Ch 12 – Organic Chemistry',      desc:'Hydrocarbons, reactions — in-chapter concepts.',               price:'₹49' },
   { class:'10', subject:'Chemistry', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Chemistry (Class 10)',          desc:'All Class 10 ICSE Chemistry chapters.',                        price:'₹249', bundleKey:'10-Chemistry-ICSE'},
-
-  // ── ICSE BIOLOGY ─────────────────────────────────────────────────────────
   { class:'6',  subject:'Biology', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Biology – Free Sample (Class 6)',   desc:'Cell, plants — free sample.',                                  price:'FREE' },
   { class:'6',  subject:'Biology', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Bio Ch 2 – The Cell',               desc:'Cell structure, organelles — in-chapter notes.',               price:'₹29' },
   { class:'6',  subject:'Biology', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Biology (Class 6)',             desc:'All Class 6 ICSE Biology chapters.',                           price:'₹149', bundleKey:'6-Biology-ICSE'},
@@ -803,8 +841,6 @@ var notesData = [
   { class:'10', subject:'Biology', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Bio Ch 1 – Cell Division',          desc:'Mitosis, meiosis, significance — in-chapter notes.',           price:'₹49' },
   { class:'10', subject:'Biology', board:'ICSE', type:'chapter', badge:'popular', badgeText:'⭐ Popular',    title:'ICSE Bio Ch 5 – Genetics',               desc:'Heredity, Mendel, chromosomes — in-chapter concepts.',         price:'₹49' },
   { class:'10', subject:'Biology', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Biology (Class 10)',            desc:'All Class 10 ICSE Biology chapters.',                          price:'₹249', bundleKey:'10-Biology-ICSE'},
-
-  // ── ICSE HISTORY ─────────────────────────────────────────────────────────
   { class:'6',  subject:'History', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE History – Free Sample (Class 6)',      desc:'Early civilisations — free sample.',                           price:'FREE' },
   { class:'6',  subject:'History', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE His Ch 1 – Harappan Civilisation',     desc:'Sites, features, decline — in-chapter notes.',                price:'₹29' },
   { class:'6',  subject:'History', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full History (Class 6)',               desc:'All Class 6 ICSE History chapters.',                           price:'₹149', bundleKey:'6-History-ICSE'},
@@ -814,31 +850,23 @@ var notesData = [
   { class:'10', subject:'History', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE History – Free Sample (Class 10)',     desc:'Board exam sample — check quality.',                           price:'FREE' },
   { class:'10', subject:'History', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE His Ch 1 – The First World War',       desc:'Causes, events, aftermath — in-chapter notes.',               price:'₹49' },
   { class:'10', subject:'History', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full History (Class 10)',              desc:'All Class 10 ICSE History chapters.',                          price:'₹249', bundleKey:'10-History-ICSE'},
-
-  // ── ICSE CIVICS ──────────────────────────────────────────────────────────
   { class:'9',  subject:'Civics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Civics – Free Sample (Class 9)',    desc:'Check quality before buying.',                                 price:'FREE' },
   { class:'9',  subject:'Civics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Civ Ch 1 – The Constitution',       desc:'Features, Preamble — in-chapter notes.',                       price:'₹49' },
   { class:'9',  subject:'Civics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Civics (Class 9)',              desc:'All Class 9 ICSE Civics chapters.',                            price:'₹249', bundleKey:'9-Civics-ICSE'},
   { class:'10', subject:'Civics', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Civics – Free Sample (Class 10)',   desc:'Board exam sample — check quality.',                           price:'FREE' },
   { class:'10', subject:'Civics', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Civ Ch 1 – The Union Legislature',  desc:'Lok Sabha, Rajya Sabha — in-chapter notes.',                   price:'₹49' },
   { class:'10', subject:'Civics', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Civics (Class 10)',             desc:'All Class 10 ICSE Civics chapters.',                           price:'₹249', bundleKey:'10-Civics-ICSE'},
-
-  // ── ICSE GEOGRAPHY ───────────────────────────────────────────────────────
   { class:'9',  subject:'Geography', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Geography – Free Sample (Class 9)',  desc:'Check quality before buying.',                                price:'FREE' },
   { class:'9',  subject:'Geography', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Geo Ch 1 – The Earth as a Planet',  desc:'Shape, size, rotation — in-chapter notes.',                   price:'₹49' },
   { class:'9',  subject:'Geography', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Geography (Class 9)',           desc:'All Class 9 ICSE Geography chapters.',                        price:'₹249', bundleKey:'9-Geography-ICSE'},
   { class:'10', subject:'Geography', board:'ICSE', type:'free',    badge:'free',    badgeText:'✅ Free',       title:'ICSE Geography – Free Sample (Class 10)', desc:'Board exam sample — check quality.',                          price:'FREE' },
   { class:'10', subject:'Geography', board:'ICSE', type:'chapter', badge:'hot',     badgeText:'🔥 Bestseller', title:'ICSE Geo Ch 2 – Map Work',               desc:'Scale, symbols, reading maps — in-chapter notes.',            price:'₹49' },
   { class:'10', subject:'Geography', board:'ICSE', type:'bundle',  badge:'bundle',  badgeText:'📦 Bundle',     title:'ICSE Full Geography (Class 10)',          desc:'All Class 10 ICSE Geography chapters.',                       price:'₹249', bundleKey:'10-Geography-ICSE'},
-
-  // ── COMING SOON: ICSE Maths all classes ──────────────────────────────────
   { class:'6',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 6 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'7',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 7 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'8',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 8 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'9',  subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 9 Maths Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
   { class:'10', subject:'Maths', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 10 Maths Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
-
-  // ── COMING SOON: ICSE English all classes ────────────────────────────────
   { class:'6',  subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 6 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'7',  subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 7 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
   { class:'8',  subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 8 English Notes – Coming Soon!',  desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹29' },
@@ -846,6 +874,7 @@ var notesData = [
   { class:'10', subject:'English', board:'ICSE', type:'soon', badge:'free', badgeText:'🔜 Soon', title:'ICSE Class 10 English Notes – Coming Soon!', desc:'We are working on it! Request your specific chapter and we will make it in 24 hrs.', price:'₹49' },
 ];
 
+// ── NOTES STATE ──────────────────────────────────────────────────────────────
 var state = { board:'CBSE', class:'6', subject:'Science', type:'all' };
 var cart = {};
 var currentRating = 0;
@@ -857,7 +886,6 @@ function go(id) {
   window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - navH - 16, behavior:'smooth' });
 }
 
-// ── FIX 1: CHIP SELECTION — properly deselect old, select new ──────────────
 function setClass(val, el) {
   state.class = val;
   document.querySelectorAll('#class-chips .pill').forEach(function(p){ p.classList.remove('on'); });
@@ -868,7 +896,6 @@ function setClass(val, el) {
 
 function setSubject(val, el) {
   state.subject = val;
-  // Remove 'on' from ALL subject chips, add only to clicked
   document.querySelectorAll('#subject-chips .pill').forEach(function(p){ p.classList.remove('on'); });
   el.classList.add('on');
   renderCards();
@@ -881,7 +908,73 @@ function setType(type, el) {
   renderCards();
 }
 
-// ── FIX 2: FREE DOWNLOAD — modal instead of WhatsApp redirect ──────────────
+// ── TUITIONS STATE ───────────────────────────────────────────────────────────
+var tState = { board:'CBSE', class:'6', subject:'Science' };
+
+var T_CBSE_SUBJECTS = {
+  '5': ['EVS','Maths','Hindi','English'],
+  '6': ['Science','SST','Maths','Hindi','English'],
+  '7': ['Science','SST','Maths','Hindi','English'],
+  '8': ['Science','SST','Maths','Hindi','English'],
+  '9': ['Science','SST','Maths','Hindi','English'],
+};
+var T_ICSE_SUBJECTS = {
+  '5': ['Physics','Chemistry','Biology','Maths','History','English'],
+  '6': ['Physics','Chemistry','Biology','Maths','History','English'],
+  '7': ['Physics','Chemistry','Biology','Maths','History','English'],
+  '8': ['Physics','Chemistry','Biology','Maths','History','English'],
+  '9': ['Physics','Chemistry','Biology','Maths','History','Civics','Geography','English'],
+};
+
+function setTBoard(val, el) {
+  tState.board = val;
+  document.querySelectorAll('#t-board-chips .pill').forEach(function(p){ p.classList.remove('on'); });
+  el.classList.add('on');
+  renderTSubjectChips();
+  updateTWABtn();
+}
+
+function setTClass(val, el) {
+  tState.class = val;
+  document.querySelectorAll('#t-class-chips .pill').forEach(function(p){ p.classList.remove('on'); });
+  el.classList.add('on');
+  renderTSubjectChips();
+  updateTWABtn();
+}
+
+function setTSubject(val, el) {
+  tState.subject = val;
+  document.querySelectorAll('#t-subject-chips .pill').forEach(function(p){ p.classList.remove('on'); });
+  el.classList.add('on');
+  updateTWABtn();
+}
+
+function renderTSubjectChips() {
+  var map = tState.board === 'ICSE' ? T_ICSE_SUBJECTS : T_CBSE_SUBJECTS;
+  var subjects = map[tState.class] || map['6'];
+  var valid = subjects.indexOf(tState.subject) !== -1;
+  if (!valid) tState.subject = subjects[0];
+  var html = subjects.map(function(s) {
+    var on = s === tState.subject ? ' on' : '';
+    return '<span class="pill' + on + '" onclick="setTSubject(\'' + s + '\',this)">' + s + '</span>';
+  }).join('');
+  var subjectContainer = document.getElementById('t-subject-chips');
+
+if(subjectContainer){
+    subjectContainer.innerHTML = html;
+}
+}
+
+function updateTWABtn() {
+  var msg = 'Hi! 👋 I want to book a FREE Trial Online Tuition Class.\n\n' +
+    '🏫 Board: ' + tState.board + '\n' +
+    '🎓 Class: ' + tState.class + '\n\n' +
+    'Please share available timing options. Thank you!';
+  document.getElementById('t-wa-btn').dataset.href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg);
+  document.getElementById('t-wa-btn').dataset.href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg);
+}
+
+// ── FREE MODAL ───────────────────────────────────────────────────────────────
 function showFreeModal(title) {
   var msg = 'Hi! I want the free sample PDF:\n\n📚 ' + title + '\n\nPlease send it!';
   document.getElementById('modal-wa-link').href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg);
@@ -892,16 +985,14 @@ function closeModal() {
   document.getElementById('free-modal').classList.remove('on');
 }
 
-// Close modal on overlay click
 document.getElementById('free-modal').addEventListener('click', function(e) {
   if (e.target === this) closeModal();
 });
 
-// ── FIX 3: BUNDLE PRICING — strikethrough original + discounted ─────────────
+// ── BUNDLE PRICING ───────────────────────────────────────────────────────────
 function getBundlePriceHTML(n) {
   var key = n.bundleKey;
   if (!key || !BUNDLE_DISCOUNTS[key]) {
-    // No discount data — show plain price
     return '<span class="cprice">' + n.price + '</span>';
   }
   var d = BUNDLE_DISCOUNTS[key];
@@ -943,7 +1034,6 @@ function renderCards() {
     var safeTitle = n.title.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
     var safePrice = n.price.replace(/'/g,"\\'");
 
-    // Coming Soon
     if (isSoon) {
       var waMsg2 = encodeURIComponent('Hi! I need notes for Class ' + n.class + ' ' + n.subject + '. Can you make them?');
       return '<div class="card" style="background:var(--yl);border-color:var(--y);">' +
@@ -954,7 +1044,6 @@ function renderCards() {
         '</div></div>';
     }
 
-    // Free sample card — uses modal now
     if (isFree) {
       return '<div class="card' + (isSelected?' picked':'') + '">' +
         '<span class="cbadge b-free">' + n.badgeText + '</span>' +
@@ -966,7 +1055,6 @@ function renderCards() {
         '</div></div>';
     }
 
-    // Bundle card — with strikethrough pricing
     if (isBundle) {
       var priceHTML = getBundlePriceHTML(n);
       return '<div class="card' + (isSelected?' picked':'') + '">' +
@@ -979,7 +1067,6 @@ function renderCards() {
         '</div></div>';
     }
 
-    // Regular chapter card
     return '<div class="card' + (isSelected?' picked':'') + '" id="card-' + n.title.replace(/[^a-zA-Z0-9]/g,'') + '">' +
       '<span class="cbadge b-' + n.badge + '">' + n.badgeText + '</span>' +
       '<h3>' + n.title + '</h3><p>' + n.desc + '</p>' +
@@ -1104,8 +1191,11 @@ function submitFeedback() {
   document.querySelectorAll('.star').forEach(function(s){ s.classList.remove('on'); });
 }
 
+// Init
 renderSubjectChips();
 renderCards();
+renderTSubjectChips();
+updateTWABtn();
 </script>
 </body>
 </html>
